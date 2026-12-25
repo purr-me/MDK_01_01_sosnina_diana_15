@@ -1,0 +1,20 @@
+﻿<Page x:Class="TimeLord_Sosnina.Pages.Timer"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:TimeLord_Sosnina.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="410" d:DesignWidth="782"
+      Title="Timer">
+
+    <Grid Background="Pink">
+        <Label x:Name="time" Content="00:00:00" Margin="298,85,298,251" Foreground="White" FontSize="48"/>
+
+        <TextBox x:Name="tbSeconds" Margin="321,193,391,192" Text="1"/>
+        <Label Content="сек" Margin="401,192,349,192" Foreground="White"/>
+
+        <Button x:Name="btnStart" Click="StartTimer" Content="Старт" Margin="274,268,408,117" Background="White" Foreground="Pink"/>
+        <Button x:Name="btnReset" Content="Сброс" Click="ResetTimer" Margin="404,268,278,117" Background="White" Foreground="Pink"/>
+    </Grid>
+</Page>

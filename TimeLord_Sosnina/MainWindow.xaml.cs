@@ -25,16 +25,30 @@ namespace TimeLord_Sosnina
             InitializeComponent();
 
             OpenPages(pages.stopwatch);
+            OpenPages(pages.timer);
         }
 
         public enum pages {
-            stopwatch
+            stopwatch,
+            timer
         }
 
         public void OpenPages(pages _page)
         {
             if (_page == pages.stopwatch)
                 frame.Navigate(new Pages.Stopwatch());
+            else if (_page == pages.timer)
+                frame.Navigate(new Pages.Timer());
+        }
+
+        private void OpenStopwatch(object sender, RoutedEventArgs e)
+        {
+            OpenPages(pages.stopwatch);
+        }
+
+        private void OpenTimer(object sender, RoutedEventArgs e)
+        {
+            OpenPages(pages.timer);
         }
     }
 }
