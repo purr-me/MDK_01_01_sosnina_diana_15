@@ -63,13 +63,18 @@ namespace TimeLord_Sosnina.Pages
                 start_stopwatch = true;
                 start.Content = "Стоп";
             }
-            else // если таймер запущен
+            else
             {
                 dispatcherTimer.Stop();
                 start_stopwatch = false;
                 start.Content = "Начать";
             }
 
+        }
+
+        private void AddInterval(object sender, RoutedEventArgs e)
+        {
+            lvIntervals.Items.Add(time.Content.ToString());
         }
     }
 }
