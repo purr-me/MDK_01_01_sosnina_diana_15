@@ -9,12 +9,21 @@
       Title="Timer">
 
     <Grid Background="Pink">
-        <Label x:Name="time" Content="00:00:00" Margin="298,85,298,251" Foreground="White" FontSize="48"/>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="177*"/>
+            <RowDefinition Height="64*"/>
+            <RowDefinition Height="169*"/>
+        </Grid.RowDefinitions>
+        <Label x:Name="time" Content="00:00:00" Margin="298,88,298,15" Foreground="White" FontSize="48" Grid.ColumnSpan="2"/>
 
-        <TextBox x:Name="tbSeconds" Margin="321,193,391,192" Text="1"/>
-        <Label Content="сек" Margin="401,192,349,192" Foreground="White"/>
+        <TextBox x:Name="tbSeconds" Margin="311,16,10,23" Text="1" Grid.Row="1"/>
+        <Label Content="сек" Margin="10,15,349,23" Foreground="White" Grid.Row="1" Grid.Column="1"/>
 
-        <Button x:Name="btnStart" Click="StartTimer" Content="Старт" Margin="274,268,408,117" Background="White" Foreground="Pink"/>
-        <Button x:Name="btnReset" Content="Сброс" Click="ResetTimer" Margin="404,268,278,117" Background="White" Foreground="Pink"/>
+        <Button x:Name="btnStart" Click="StartTimer" Content="Старт" Margin="274,27,17,117" Background="White" Foreground="Pink" Grid.Row="2"/>
+        <Button x:Name="btnReset" Content="Сброс" Click="ResetTimer" Margin="13,27,278,117" Background="White" Foreground="Pink" Grid.Row="2" Grid.Column="1"/>
     </Grid>
 </Page>
