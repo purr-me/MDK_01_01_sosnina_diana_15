@@ -50,7 +50,7 @@ namespace TimeLord_Sosnina.Pages
 
                 if (seconds <= 0)
                 {
-                    MessageBox.Show("Введите количество секунд > 0");
+                    MessageBox.Show("Введите число > 0");
                     return;
                 }
 

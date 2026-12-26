@@ -72,9 +72,18 @@ namespace TimeLord_Sosnina.Pages
 
         }
 
+        float predSec = 0;
         private void AddInterval(object sender, RoutedEventArgs e)
         {
-            lvIntervals.Items.Add(time.Content.ToString());
+            float interval = full_second - predSec;
+
+            float hours = interval / 3600;
+            float minutes = (interval % 3600) / 60;
+            float seconds = interval % 60;
+
+            lvIntervals.Items.Add(hours.ToString("00") + ":" + minutes.ToString("00") + ":" + seconds.ToString("00"));
+
+            predSec = full_second;
         }
     }
 }
